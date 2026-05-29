@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>ボーノ チャンネル紹介ページ</title>
+        <link rel="stylesheet" href="./YT.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+        content="ボーノとか言う専門生のチャンネル紹介ページ。War Robots無課金実況を中心に活動しています。">
+    </head>
+
+    <body>
+        <header>
+            <h1><a href="index.html">HOME</a></h1>
+            <h2>ボーノとか言う専門生</h2>
+                        <div class="menu-area">
+                <button class="menu-icon" aria-label="メニューを開く">
+                    ≡
+                </button>
+                <div class="menu-panel">
+                    <nav id="global-navi">
+                        <ul>
+                            <li><a href="YT-ov.html">チャンネル概要</a></li>
+                            <li><a href="YT-re.html">おすすめ動画</a></li>
+                        </ul>
+                    </nav>
+                    <div id="side">
+                        <aside>
+                            <p>X(旧Twitter)</p>
+                            <a href="https://x.com/bornodaigakusei" target="_blank">
+                                <img src="./img-YT/x-icon.jpg" alt="x-img" class="x-img">
+                            </a>
+                            <p>YouTube</p>
+                            <a href="https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%8E%E3%81%A8%E3%81%8B%E8%A8%80%E3%81%86%E5%A4%A7%E5%AD%A6%E7%94%9F" target="_blank">
+                                <img src="./img-YT/YT-icon.png" alt="YT-img" class="YT-img">
+                            </a>
+                        </aside>
+                </div>
+            </div>
+
+        </header>
+
+        <div id="wrapper">
+            <div id="main">
+                <div id="breadcrumb">
+                    <ol>
+                        <li><a href="index.html">HOME</a></li>
+                    </ol>
+                </div>
+
+                <article>
+                    <h1>～自由気ままに、好きなことを～</h1>
+                    <h3>はいどうも～ボーノです～。</h3>
+                    <p>当サイトを閲覧いただきありがとうございます！</p>
+                    <p>当サイトでは、<a href="YT-ov.html">チャンネルの概要</a>、<a href="YT-re.html">おすすめ動画</a>を掲載しております。</p>
+                    <p>IT専門学生の、まだまだ未熟な私が作成したサイトですが、<br>
+                        当サイトを通して、私についてもっと知っていただけると嬉しいです。</p>
+
+                    <section>
+                        <a href="YT-ov.html" class="button">チャンネル概要へ</a>
+                        <a href="YT-re.html" class="button">おすすめ動画一覧へ</a>
+                    </section>
+                    
+                    <section class="channel-intro">
+                        <h2>このチャンネルについて</h2>
+                        <p>廃課金ゲーであるWar Robots(以降WR)を無課金でプレイし、<br>チャンピオンリーグを目指しています。</p>
+                        <p>ほかにも、過去にPUBG Mobileの動画を投稿しています。</p>
+                    </section>
+
+                    <section class="channel-point">
+                        <h2>チャンネルの特徴</h2>
+                        <ul>
+                            <li>WRを無課金でプレイ</li>
+                            <li>無課金プレイヤーの現実を届けます</li>
+                            <li>このゲームを無課金で続ける秘訣も紹介しています！</li>
+                        </ul>
+                    </section>
+
+                    <section class="future">
+                        <h2>今後について</h2>
+                        <p>しばらくはWRを中心に動画投稿をしていきます。</p>
+                        <p>他ゲームの実況も検討したいので、案を出していただけると嬉しいです。</p>
+                    </section>
+
+                        <a href="https://www.youtube.com/@%E3%83%9C%E3%83%BC%E3%83%8E%E3%81%A8%E3%81%8B%E8%A8%80%E3%81%86%E5%A4%A7%E5%AD%A6%E7%94%9F"
+                            class="channel-link" target="_blank">チャンネルはこちら
+                        </a>
+                </article>
+
+                <footer>
+                    <p class="footer-name">&copy; 2026 ボーノとか言う専門生</p>
+                    <p class="footer-message">Build with HTML & CSS</p>
+                </footer>
+
+            </div>
+        </div>
+
+        <script>
+        let lastScroll = 0;
+
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => {
+
+            const currentScroll =
+            window.pageYOffset;
+
+            if (currentScroll > lastScroll) {
+
+                header.classList.add("hide");
+
+            } else {
+
+                header.classList.remove("hide");
+            }
+
+            lastScroll = currentScroll;
+        });
+        </script>
+    </body>
+</html>
